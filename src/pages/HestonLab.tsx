@@ -98,8 +98,8 @@ export function HestonLab() {
         />
       </div>
 
-      <div className="grid md:grid-cols-2 gap-6">
-        <div className="card">
+      <div className="grid md:grid-cols-2 gap-6 min-w-0">
+        <div className="card min-w-0">
           <h3 className="text-lg font-medium mb-4">Variance Paths</h3>
           <Plot
             data={result.variances.slice(0, 15).map((path) => ({
@@ -115,7 +115,7 @@ export function HestonLab() {
             config={{ displayModeBar: false, responsive: true }}
           />
         </div>
-        <div className="card">
+        <div className="card min-w-0">
           <h3 className="text-lg font-medium mb-4">Terminal Price Distribution</h3>
           <Plot
             data={[{ x: terminalS, type: 'histogram', marker: { color: '#2dd4bf' } }]}
