@@ -116,8 +116,8 @@ export function VasicekLab() {
         />
       </div>
 
-      <div className="grid md:grid-cols-2 gap-6">
-        <div className="card">
+      <div className="grid md:grid-cols-2 gap-6 min-w-0">
+        <div className="card min-w-0">
           <h3 className="text-lg font-medium mb-4">Terminal Rate Distribution</h3>
           <Plot
             data={[{ x: terminalRates, type: 'histogram', marker: { color: '#22d3ee' } }]}
@@ -130,7 +130,7 @@ export function VasicekLab() {
             config={{ displayModeBar: false, responsive: true }}
           />
         </div>
-        <div className="card">
+        <div className="card min-w-0">
           <h3 className="text-lg font-medium mb-4">Analytical Moments</h3>
           <div className="space-y-3 text-sm">
             <p>Conditional expectation at T:</p>
